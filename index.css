@@ -1,0 +1,30 @@
+body{
+    background-image: url("https://t3.ftcdn.net/jpg/01/67/84/96/360_F_167849685_T2ZPvzMwneBl3zvt74by94gSM01hU2qn.jpg  ");
+
+display: flex;
+justify-content: center ;
+        background-size: cover;
+        color: rgb(228, 4, 19);
+        margin: 0%;
+}
+
+.Point-btn {
+    display: grid;
+    grid-template-columns: repeat(3, 100px); 
+    gap: 10px; 
+height: 50px;
+margin-bottom: 25%;
+}
+.reset-btn{
+   height: 50px;
+   width: 100px; 
+}
+
+.reset-btn{
+    background-color: bisque;
+    border-radius: 10px;
+}
+.button{
+    background-color: bisque;
+    border-radius: 10px;
+}
